@@ -1,0 +1,13 @@
+{
+  "name": "knl-blue-label",
+  "version": "1.0.0",
+  "description": "Redirects knl-blue-label.vercel.app (QR on tags) to https://knlfloresecuador.com",
+  "scripts": {
+    "build": "echo 'Static HTML project - no build required'",
+    "lint": "echo 'No linting configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.1.0"
+  }
+}
